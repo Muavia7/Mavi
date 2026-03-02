@@ -1,0 +1,481 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mavi Excellence | Education Institute</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        navy: '#0f172a',
+                        gold: '#d4af37',
+                    }
+                }
+            }
+        }
+    </script>
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="antialiased text-slate-800">
+
+    <!-- Top Bar Ticker -->
+    <div class="ticker-wrap h-10 flex items-center font-medium text-sm">
+        <div class="ticker">
+            <span class="mx-8"><i class="fa-solid fa-graduation-cap text-gold mr-2"></i> Welcome to Mavi Excellence
+                Education Institute</span>
+            <span class="mx-8"><i class="fa-solid fa-bullhorn text-gold mr-2"></i> Fall 2026 Admissions are now
+                OPEN!</span>
+            <span class="mx-8"><i class="fa-solid fa-award text-gold mr-2"></i> Ranked #1 in Cutting-Edge Tech
+                Education</span>
+            <span class="mx-8"><i class="fa-solid fa-graduation-cap text-gold mr-2"></i> Welcome to Mavi Excellence
+                Education Institute</span>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="sticky top-0 z-50 glass-panel border-b border-gray-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-20 items-center">
+                <div class="flex-shrink-0 flex items-center gap-3 cursor-pointer">
+                    <div
+                        class="w-10 h-10 bg-navy rounded-lg flex items-center justify-center text-gold font-bold text-xl shadow-lg">
+                        M
+                    </div>
+                    <span class="font-bold text-2xl tracking-tight text-navy">Mavi <span
+                            class="text-gold">Excellence</span></span>
+                </div>
+                <div class="hidden md:flex space-x-6 items-center font-medium text-slate-600 text-sm">
+                    <a href="#home" class="hover:text-gold transition">Home</a>
+                    <a href="#about" class="hover:text-gold transition">About Us</a>
+                    <a href="#campus" class="hover:text-gold transition">Campus</a>
+                    <a href="#courses" class="hover:text-gold transition">Programs</a>
+                    <a href="#faculty" class="hover:text-gold transition">Experts</a>
+                    <a href="#admissions" class="hover:text-gold transition">Admissions</a>
+                    <a href="#reviews" class="hover:text-gold transition">Reviews</a>
+                    <a href="admin.html" class="px-5 py-2.5 rounded-md btn-primary text-sm shadow-md ml-2"><i
+                            class="fa-solid fa-lock mr-2"></i> Admin Login</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="relative pt-32 pb-40 overflow-hidden flex items-center justify-center min-h-[90vh]">
+
+        <!-- Glass overlay for readability over the picture -->
+        <div class="absolute inset-0 bg-white/40 backdrop-blur-[2px] z-0"></div>
+
+        <!-- Animated Background Orbs (Glassmorphism Behind) -->
+        <div class="absolute top-1/4 left-10 w-96 h-96 bg-gold/15 rounded-full blur-[100px] animate-float z-0"></div>
+        <div
+            class="absolute bottom-10 right-10 w-[500px] h-[500px] bg-navy/10 rounded-full blur-[120px] animate-float-delayed z-0">
+        </div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 text-center flex flex-col items-center">
+
+            <div
+                class="inline-flex items-center gap-2 py-2 px-4 rounded-full bg-white/60 backdrop-blur-md border border-white/80 shadow-sm mb-8 animate-[fade-in-down_1s_ease-out]">
+                <span class="w-2 h-2 rounded-full bg-gold animate-pulse"></span>
+                <span class="text-xs font-bold text-navy tracking-widest uppercase">Pioneering the Future</span>
+            </div>
+
+            <h1 class="text-6xl md:text-8xl font-black text-navy leading-[1.1] mb-6 tracking-tight drop-shadow-sm">
+                Redefining <br class="hidden md:block" />
+                <span class="text-gradient-gold">Excellence</span> in Education
+            </h1>
+
+            <p
+                class="mt-2 text-xl md:text-2xl text-slate-600 max-w-3xl mx-auto font-light leading-relaxed mb-12 drop-shadow-sm opacity-90">
+                Join our elite institution to master Artificial Intelligence, Full-Stack Development, and Business
+                Leadership.
+            </p>
+
+            <div class="flex flex-col sm:flex-row justify-center gap-6 w-full max-w-lg">
+                <a href="#admissions"
+                    class="px-8 py-5 rounded-xl btn-gold text-lg shadow-2xl flex-1 flex justify-center items-center group relative overflow-hidden">
+                    <span class="relative z-10">Apply For 2026</span>
+                    <i
+                        class="fa-solid fa-arrow-right ml-3 relative z-10 group-hover:translate-x-1 transition-transform"></i>
+                </a>
+                <a href="#courses"
+                    class="px-8 py-5 rounded-xl btn-secondary text-lg backdrop-blur-md flex-1 flex justify-center items-center">
+                    Explore Programs
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Analytics & Stats (Premium Animated Cards) -->
+    <section class="py-16 relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 -mt-24 relative z-20">
+            <div class="grid grid-cols-2 lg:grid-cols-4 gap-6 text-center">
+                <div class="glass-card p-8 rounded-2xl flex flex-col items-center justify-center glow-on-hover">
+                    <div
+                        class="w-16 h-16 bg-navy/5 text-navy rounded-full flex items-center justify-center text-2xl mb-4">
+                        <i class="fa-solid fa-building-columns"></i>
+                    </div>
+                    <div class="text-4xl font-black text-navy mb-1 tracking-tight">98%</div>
+                    <div class="text-xs text-slate-500 font-bold uppercase tracking-widest h-auto">Placement Rate</div>
+                </div>
+                <div
+                    class="glass-card p-8 rounded-2xl flex flex-col items-center justify-center glow-on-hover border-gold/30">
+                    <div
+                        class="w-16 h-16 bg-gold/10 text-gold rounded-full flex items-center justify-center text-2xl mb-4">
+                        <i class="fa-solid fa-globe"></i>
+                    </div>
+                    <div class="text-4xl font-black text-navy mb-1 tracking-tight">50+</div>
+                    <div class="text-xs text-slate-500 font-bold uppercase tracking-widest h-auto">Global Experts</div>
+                </div>
+                <div class="glass-card p-8 rounded-2xl flex flex-col items-center justify-center glow-on-hover">
+                    <div
+                        class="w-16 h-16 bg-navy/5 text-navy rounded-full flex items-center justify-center text-2xl mb-4">
+                        <i class="fa-solid fa-user-graduate"></i>
+                    </div>
+                    <div class="text-4xl font-black text-navy mb-1 tracking-tight">12k</div>
+                    <div class="text-xs text-slate-500 font-bold uppercase tracking-widest h-auto">Alumni Network</div>
+                </div>
+                <div class="glass-card p-8 rounded-2xl flex flex-col items-center justify-center glow-on-hover">
+                    <div
+                        class="w-16 h-16 bg-navy/5 text-navy rounded-full flex items-center justify-center text-2xl mb-4">
+                        <i class="fa-solid fa-book-bookmark"></i>
+                    </div>
+                    <div class="text-4xl font-black text-navy mb-1 tracking-tight">15</div>
+                    <div class="text-xs text-slate-500 font-bold uppercase tracking-widest h-auto">Premium Courses</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Us Section -->
+    <section id="about" class="py-24 relative overflow-hidden bg-white/40 backdrop-blur-sm border-t border-white/50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+                <div>
+                    <span
+                        class="inline-block py-1 px-3 rounded-full bg-gold/10 text-gold-hover border border-gold/20 font-semibold text-sm mb-4 uppercase tracking-wide">
+                        Who We Are
+                    </span>
+                    <h2 class="text-4xl md:text-5xl font-bold text-navy mb-6 leading-tight">Pioneering the Future of
+                        <span class="text-gold border-b-4 border-gold">Digital Education</span>
+                    </h2>
+                    <p class="text-lg text-slate-600 mb-6 leading-relaxed">
+                        At Mavi Excellence, we are more than just an educational institution; we are a vibrant ecosystem
+                        of innovation. Founded by industry veterans, our mission is to abridge the gap between
+                        traditional academia and the fast-paced demands of the Silicon Valley tech industry.
+                    </p>
+                    <p class="text-lg text-slate-600 mb-8 leading-relaxed">
+                        We blend rigorous theoretical foundations with intense, hands-on live project experience to
+                        forge the next generation of global tech leaders, AI researchers, and business magnates.
+                    </p>
+                    <ul class="space-y-4 mb-8">
+                        <li class="flex items-center text-navy font-medium"><i
+                                class="fa-solid fa-check-circle text-gold text-xl mr-3"></i> Top 1% Global Faculty</li>
+                        <li class="flex items-center text-navy font-medium"><i
+                                class="fa-solid fa-check-circle text-gold text-xl mr-3"></i> Silicon Valley Industry
+                            Partnerships</li>
+                        <li class="flex items-center text-navy font-medium"><i
+                                class="fa-solid fa-check-circle text-gold text-xl mr-3"></i> 100% Guaranteed Internship
+                            Placement</li>
+                    </ul>
+                </div>
+                <div class="relative">
+                    <div class="absolute inset-0 bg-gold/20 transform rotate-3 rounded-3xl"></div>
+                    <img src="assets/facility_building.png" alt="Mavi Excellence Building"
+                        class="relative rounded-3xl shadow-2xl z-10 w-full object-cover aspect-video border-4 border-white">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Campus & Experience (Gallery) -->
+    <section id="campus" class="py-24 bg-navy/80 backdrop-blur-md text-white relative border-y border-navy/50">
+        <div
+            class="absolute top-0 left-0 w-full h-full bg-[url('data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI0MCIgaGVpZ2h0PSI0MCI+PGNpcmNsZSBjeD0iMjAiIGN5PSIyMCIgcj0iMSIgZmlsbD0icmdiYSgyNTUsIDI1NSwgMjU1LCAwLjA1KSIvPjwvc3ZnPg==')] opacity-30 pointer-events-none">
+        </div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-white mb-4">World-Class <span class="text-gold">Campus</span></h2>
+                <p class="text-lg text-slate-400 max-w-2xl mx-auto">Discover our state-of-the-art facilities designed to
+                    foster creativity, collaboration, and breakthrough innovations.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Gallery Item 1 -->
+                <div class="group relative overflow-hidden rounded-2xl shadow-2xl cursor-pointer">
+                    <img src="assets/facility_building.png" alt="Exterior"
+                        class="w-full h-80 object-cover transition duration-700 transform group-hover:scale-110">
+                    <div class="absolute inset-0 bg-gradient-to-t from-navy via-navy/50 to-transparent opacity-80">
+                    </div>
+                    <div
+                        class="absolute bottom-0 left-0 p-8 w-full transform translate-y-4 group-hover:translate-y-0 transition duration-300">
+                        <h3 class="text-2xl font-bold text-white mb-2">Main Campus</h3>
+                        <p
+                            class="text-slate-300 text-sm opacity-0 group-hover:opacity-100 transition duration-500 delay-100">
+                            Located in the heart of the tech hub with premium amenities.</p>
+                    </div>
+                </div>
+                <!-- Gallery Item 2 -->
+                <div class="group relative overflow-hidden rounded-2xl shadow-2xl cursor-pointer">
+                    <img src="assets/facility_classroom.png" alt="Classroom Lab"
+                        class="w-full h-80 object-cover transition duration-700 transform group-hover:scale-110">
+                    <div class="absolute inset-0 bg-gradient-to-t from-navy via-navy/50 to-transparent opacity-80">
+                    </div>
+                    <div
+                        class="absolute bottom-0 left-0 p-8 w-full transform translate-y-4 group-hover:translate-y-0 transition duration-300">
+                        <h3 class="text-2xl font-bold text-white mb-2">Advanced Tech Labs</h3>
+                        <p
+                            class="text-slate-300 text-sm opacity-0 group-hover:opacity-100 transition duration-500 delay-100">
+                            Fully equipped smart classrooms with AR/VR capabilities.</p>
+                    </div>
+                </div>
+                <!-- Gallery Item 3 -->
+                <div class="group relative overflow-hidden rounded-2xl shadow-2xl cursor-pointer">
+                    <img src="assets/facility_projects.png" alt="Live Projects"
+                        class="w-full h-80 object-cover transition duration-700 transform group-hover:scale-110">
+                    <div class="absolute inset-0 bg-gradient-to-t from-navy via-navy/50 to-transparent opacity-80">
+                    </div>
+                    <div
+                        class="absolute bottom-0 left-0 p-8 w-full transform translate-y-4 group-hover:translate-y-0 transition duration-300">
+                        <h3 class="text-2xl font-bold text-white mb-2">Live Industry Projects</h3>
+                        <p
+                            class="text-slate-300 text-sm opacity-0 group-hover:opacity-100 transition duration-500 delay-100">
+                            Students collaborating on real-world AI and robotics challenges.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Programs / Courses section -->
+    <section id="courses" class="py-24 relative bg-white/50 backdrop-blur-sm border-b border-white/50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-navy mb-4">Elite <span class="text-gold">Programs</span></h2>
+                <p class="text-lg text-slate-500 max-w-2xl mx-auto">Industry-aligned curriculum designed to launch your
+                    career into top-tier tech and business domains.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8" id="course-list">
+                <!-- Courses injected via JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Faculty / Meet Our Experts Section -->
+    <section id="faculty" class="py-24 bg-white/30 backdrop-blur-md relative border-y border-white/50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-navy mb-4">Meet Our <span class="text-gold">Experts</span></h2>
+                <p class="text-lg text-slate-500 max-w-2xl mx-auto gap-2">Learn directly from industry leaders,
+                    innovators, and subject matter authorities.</p>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8" id="faculty-list">
+                <!-- Faculty injected via JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Admissions & Verification Section -->
+    <section id="admissions" class="py-24 relative bg-white/40 backdrop-blur-md">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-16">
+
+                <!-- Online Admission Form -->
+                <div class="glass-card p-8 md:p-12 rounded-2xl relative overflow-hidden">
+                    <div class="absolute top-0 left-0 w-2 h-full bg-navy"></div>
+                    <h3 class="text-3xl font-bold text-navy mb-2">Online Admission</h3>
+                    <p class="text-slate-500 mb-8">Secure your seat for the upcoming cohort.</p>
+
+                    <form id="admission-form" class="space-y-6">
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                            <div>
+                                <label class="block text-sm font-medium text-slate-700 mb-2">First Name</label>
+                                <input type="text" required
+                                    class="w-full px-4 py-3 rounded-lg border border-slate-300 focus:ring-2 focus:ring-gold focus:border-gold outline-none transition bg-white/80">
+                            </div>
+                            <div>
+                                <label class="block text-sm font-medium text-slate-700 mb-2">Last Name</label>
+                                <input type="text" required
+                                    class="w-full px-4 py-3 rounded-lg border border-slate-300 focus:ring-2 focus:ring-gold focus:border-gold outline-none transition bg-white/80">
+                            </div>
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-slate-700 mb-2">Email Address</label>
+                            <input type="email" required
+                                class="w-full px-4 py-3 rounded-lg border border-slate-300 focus:ring-2 focus:ring-gold focus:border-gold outline-none transition bg-white/80">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-slate-700 mb-2">Select Program</label>
+                            <select required
+                                class="w-full px-4 py-3 rounded-lg border border-slate-300 focus:ring-2 focus:ring-gold focus:border-gold outline-none transition bg-white/80">
+                                <option value="" disabled selected>Choose a course</option>
+                                <option>Advanced AI & Machine Learning</option>
+                                <option>Full-Stack Web Engineering</option>
+                                <option>Cloud Architecture & DevOps</option>
+                            </select>
+                        </div>
+                        <button type="submit"
+                            class="w-full py-4 rounded-lg btn-navy bg-navy text-white hover:bg-gold hover:text-navy font-semibold transition shadow-lg text-lg">
+                            Submit Application
+                        </button>
+                        <div id="form-msg"
+                            class="hidden text-center text-sm font-medium p-3 rounded-lg bg-green-100 text-green-700 mt-4">
+                        </div>
+                    </form>
+                </div>
+
+                <!-- Verify Certificate -->
+                <div id="verify"
+                    class="glass-card p-8 md:p-12 rounded-2xl flex flex-col justify-center relative overflow-hidden">
+                    <div class="absolute top-0 right-0 w-32 h-32 bg-gold/10 rounded-full blur-2xl -z-10"></div>
+
+                    <i class="fa-solid fa-shield-halved text-5xl text-gold mb-6"></i>
+                    <h3 class="text-3xl font-bold text-navy mb-2">Verify Certificate</h3>
+                    <p class="text-slate-500 mb-8">Employers and partners can verify the authenticity of credentials
+                        issued by Mavi Excellence.</p>
+
+                    <div class="flex flex-col sm:flex-row gap-4">
+                        <input type="text" id="cert-id" placeholder="Enter Certificate ID (e.g., MAVI-2026-X8)"
+                            class="flex-1 px-4 py-4 rounded-lg border border-slate-300 focus:ring-2 focus:ring-gold outline-none bg-white/80">
+                        <button onclick="verifyCertificate()"
+                            class="px-8 py-4 rounded-lg btn-secondary whitespace-nowrap font-medium">
+                            <i class="fa-solid fa-magnifying-glass mr-2"></i> Verify
+                        </button>
+                    </div>
+                    <div id="verify-msg" class="mt-6 text-sm"></div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials / Reviews Section -->
+    <section id="reviews" class="py-24 bg-white/40 backdrop-blur-md border-y border-slate-200/60 relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <span
+                    class="inline-block py-1 px-3 rounded-full bg-navy/5 text-navy border border-navy/10 font-semibold text-sm mb-4 uppercase tracking-wide">
+                    Success Stories
+                </span>
+                <h2 class="text-4xl font-bold text-navy mb-4">Student <span class="text-gold">Reviews</span></h2>
+                <p class="text-lg text-slate-500 max-w-2xl mx-auto">Hear directly from our alumni who have transformed
+                    their careers through Mavi Excellence.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <!-- Review 1 -->
+                <div class="glass-card p-8 rounded-2xl relative">
+                    <i class="fa-solid fa-quote-left absolute top-8 right-8 text-6xl text-slate-100 -z-10"></i>
+                    <div class="flex items-center gap-1 text-gold mb-6 text-sm">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                            class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                            class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="text-slate-600 text-lg italic mb-8 relative z-10">
+                        "Enrolling in the Full-Stack Engineering program was the best decision of my life. The live
+                        projects gave me the exact hands-on experience employers look for. I secured a senior role at a
+                        top tech firm before even graduating!"
+                    </p>
+                    <div class="flex items-center gap-4">
+                        <img src="assets/reviewer_1.png" alt="Student"
+                            class="w-14 h-14 rounded-full object-cover border-2 border-gold outline outline-2 outline-offset-2 outline-slate-100">
+                        <div>
+                            <h5 class="font-bold text-navy">Michael T.</h5>
+                            <p class="text-sm text-slate-500">Software Engineer @ InnovateTech</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Review 2 -->
+                <div class="glass-card p-8 rounded-2xl relative border-gold/30">
+                    <i class="fa-solid fa-quote-left absolute top-8 right-8 text-6xl text-slate-100 -z-10"></i>
+                    <div class="flex items-center gap-1 text-gold mb-6 text-sm">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                            class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                            class="fa-solid fa-star-half-stroke"></i>
+                    </div>
+                    <p class="text-slate-600 text-lg italic mb-8 relative z-10">
+                        "The AI & Machine Learning curriculum is incredibly rigorous and cutting-edge. Dr. Jenkins
+                        brings a level of expertise that is unmatched. The immersive environment and state-of-the-art
+                        labs provided everything I needed to excel."
+                    </p>
+                    <div class="flex items-center gap-4">
+                        <img src="assets/reviewer_2.png" alt="Student"
+                            class="w-14 h-14 rounded-full object-cover border-2 border-gold outline outline-2 outline-offset-2 outline-slate-100">
+                        <div>
+                            <h5 class="font-bold text-navy">Sarah L.</h5>
+                            <p class="text-sm text-slate-500">AI Researcher @ DataSys</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-navy/90 backdrop-blur-xl text-white pt-16 pb-8 border-t-4 border-gold">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-12 mb-12">
+                <div class="col-span-1 md:col-span-2">
+                    <div class="flex items-center gap-3 mb-6">
+                        <div
+                            class="w-10 h-10 bg-gold rounded-lg flex items-center justify-center text-navy font-bold text-xl">
+                            M</div>
+                        <span class="font-bold text-2xl tracking-tight">Mavi <span
+                                class="text-gold">Excellence</span></span>
+                    </div>
+                    <p class="text-slate-400 max-w-sm">Empowering the next generation of digital leaders with
+                        world-class education and industry expertise.</p>
+                </div>
+                <div>
+                    <h4 class="text-lg font-semibold mb-6 border-b border-slate-700 pb-2 inline-block">Quick Links</h4>
+                    <ul class="space-y-3 text-slate-400">
+                        <li><a href="#courses" class="hover:text-gold transition">Programs</a></li>
+                        <li><a href="#faculty" class="hover:text-gold transition">Experts</a></li>
+                        <li><a href="#admissions" class="hover:text-gold transition">Admissions</a></li>
+                        <li><a href="admin.html" class="hover:text-gold transition">Admin Portal</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-lg font-semibold mb-6 border-b border-slate-700 pb-2 inline-block">Contact</h4>
+                    <ul class="space-y-3 text-slate-400">
+                        <li><i class="fa-solid fa-location-dot mr-2 text-gold"></i> Silicon Valley Campus</li>
+                        <li><i class="fa-solid fa-envelope mr-2 text-gold"></i> admissions@maviexcellence.edu</li>
+                        <li><i class="fa-solid fa-phone mr-2 text-gold"></i> +1 (800) 555-MAVI</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-slate-800 pt-8 text-center text-slate-500 text-sm">
+                &copy; 2026 Mavi Excellence Education Institute. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+    <!-- Faculty Details Modal -->
+    <div id="faculty-modal" class="modal-overlay fixed inset-0 z-[100] flex items-center justify-center p-4">
+        <div class="modal-content bg-white rounded-2xl w-full max-w-2xl overflow-hidden shadow-2xl relative">
+            <button onclick="closeModal()"
+                class="absolute top-4 right-4 w-10 h-10 bg-slate-100 rounded-full flex items-center justify-center text-slate-500 hover:bg-slate-200 hover:text-navy transition z-10">
+                <i class="fa-solid fa-xmark text-xl"></i>
+            </button>
+            <div id="modal-body" class="p-0">
+                <!-- Modal content injected via JS -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Application Script -->
+    <script src="app.js"></script>
+</body>
+
+</html>
